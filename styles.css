@@ -211,3 +211,13 @@
     padding: 22px;
   }
 }
+/* CORRECCIÓN: OCULTAR MENÚ MÓVIL EN LAPTOP */
+@media (min-width: 601px) {
+  .menu-toggle {
+    display: none !important;
+  }
+
+  .mobile-menu {
+    display: none !important;
+  }
+}
